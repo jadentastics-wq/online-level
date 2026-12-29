@@ -1,13 +1,30 @@
 {
   "geode": "6.1.0",
-  "gd": { "android": "2.2091" },
-  "version": "v1.0.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "version": "v2.0.0",
   "id": "jadentastics-wq.online-level",
   "name": "Online Level",
   "developer": "jadentastics-wq",
-  "description": "Open your favorite online levels from the main levels screen.",
+  "description": "Adds an online level page after the last main level.",
   "settings": {
-    "enabled": { "name": "Enabled", "type": "bool", "default": true },
-    "online-level": { "name": "Online Level", "description": "Level ID. For more than one, separate them with commas.", "type": "string", "default": "" }
+    "enabled": {
+      "name": "Enabled",
+      "type": "bool",
+      "default": true
+    },
+    "online-level": {
+      "name": "Online Level",
+      "description": "The ID of the online level.",
+      "type": "string",
+      "default": ""
+    },
+    "level-name": {
+      "name": "Level Name",
+      "description": "The name shown on the main level page.",
+      "type": "string",
+      "default": "Online Level"
+    }
   }
 }
